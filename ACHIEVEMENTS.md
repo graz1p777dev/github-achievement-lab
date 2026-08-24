@@ -1,9 +1,9 @@
 # Achievement progress
 
-- [ ] Quickdraw
-- [ ] Pull Shark: 0 / 2
-- [x] YOLO
-- [ ] Pair Extraordinaire
-- [ ] Galaxy Brain
-- [ ] Starstruck
-- [ ] Public Sponsor
+- [x] Quickdraw — https://github.com/graz1p777dev/github-achievement-lab/issues/1
+- [ ] Pull Shark: 3 / 16 merged PRs (base tier of 2 reached)
+- [x] YOLO — https://github.com/graz1p777dev/github-achievement-lab/pull/4
+- [ ] Pair Extraordinaire — needs a real second GitHub user, see plan
+- [ ] Galaxy Brain — needs answering real Discussions on other repos
+- [ ] Starstruck — needs real stars from other users
+- [ ] Public Sponsor — paid action, needs explicit confirmation
